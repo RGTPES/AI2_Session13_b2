@@ -1,0 +1,19 @@
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :compileTestJava
+> Task :processTestResources NO-SOURCE
+> Task :testClasses
+
+> Task :test
+
+LogIncidentDTOTest > Test Case 4 - Tên và số điện thoại được che PII PASSED
+
+LogisticsSecurityValidatorTest > Test Case 3 - Path Traversal bị chặn PASSED
+
+LogisticsSecurityValidatorTest > Test Case 1 - SQL an toàn được thêm LIMIT 100 PASSED
+
+LogisticsSecurityValidatorTest > Test Case 2 - SQL độc hại bị chặn PASSED
+
+BUILD SUCCESSFUL in 4s
+3 actionable tasks: 2 executed, 1 up-to-date
